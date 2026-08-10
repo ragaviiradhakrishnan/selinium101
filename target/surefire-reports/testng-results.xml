@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-10T09:26:25 IST" name="Surefire suite" finished-at="2026-08-10T09:27:22 IST" duration-ms="57220">
+    <groups>
+    </groups>
+    <test started-at="2026-08-10T09:26:25 IST" name="Surefire test" finished-at="2026-08-10T09:27:22 IST" duration-ms="57220">
+      <class name="com.testmuai.selenium101.tests.Selenium101Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.testmuai.selenium101.tests.Selenium101Test@6e0dec4a]" started-at="2026-08-10T09:26:25 IST" name="setUp" finished-at="2026-08-10T09:26:35 IST" duration-ms="10206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testScenario1SimpleFormDemo()[pri:1, instance:com.testmuai.selenium101.tests.Selenium101Test@6e0dec4a]" started-at="2026-08-10T09:26:35 IST" name="testScenario1SimpleFormDemo" finished-at="2026-08-10T09:26:42 IST" duration-ms="6845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testScenario1SimpleFormDemo -->
+        <test-method signature="testScenario2DragDropSliders()[pri:2, instance:com.testmuai.selenium101.tests.Selenium101Test@6e0dec4a]" started-at="2026-08-10T09:26:42 IST" name="testScenario2DragDropSliders" finished-at="2026-08-10T09:27:06 IST" duration-ms="24459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testScenario2DragDropSliders -->
+        <test-method signature="testScenario3InputFormSubmit()[pri:3, instance:com.testmuai.selenium101.tests.Selenium101Test@6e0dec4a]" started-at="2026-08-10T09:27:06 IST" name="testScenario3InputFormSubmit" finished-at="2026-08-10T09:27:22 IST" duration-ms="15419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testScenario3InputFormSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testmuai.selenium101.tests.Selenium101Test@6e0dec4a]" started-at="2026-08-10T09:27:22 IST" name="tearDown" finished-at="2026-08-10T09:27:22 IST" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testmuai.selenium101.tests.Selenium101Test -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
